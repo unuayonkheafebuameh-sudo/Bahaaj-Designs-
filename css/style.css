@@ -177,3 +177,14 @@ button { font: inherit; }
   .glow-one { right: -24%; top: 38%; opacity: .55; }
   .glow-two { left: -24%; top: 61%; opacity: .48; }
 }
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo {
+    width: 110px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
